@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TKT-001",
+    "title": "Website checkout button broken",
+    "description": "Customers can't complete purchases; the 'Complete Order' button is unresponsive on the final checkout page.",
+    "customer": "AlphaTech Solutions",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-25T10:00:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "title": "Update email footer with new branding",
+    "description": "The current email templates are using outdated company logos and branding colors in the footer. Need to update all templates.",
+    "customer": "Beta Innovations",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-25T11:30:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "title": "Server response time spiking after midnight",
+    "description": "Observed intermittent spikes in API response times, particularly between 12:00 AM and 3:00 AM UTC. Needs investigation.",
+    "customer": "Gamma Corp",
+    "priority": "Critical",
+    "status": "Investigating",
+    "createdAt": "2025-09-25T14:45:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "title": "New user registration flow confusing",
+    "description": "Several new users have reported difficulty completing the account registration process due to unclear instructions and mandatory fields.",
+    "customer": "Delta Systems",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-26T08:15:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "title": "Documentation review for API v2.1",
+    "description": "The public documentation for the recently released API version 2.1 contains outdated examples and missing parameter descriptions.",
+    "customer": "Epsilon Group",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-26T09:50:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "title": "Password reset email not being received",
+    "description": "Users are reporting that they are not receiving the password reset email, even after checking spam folders.",
+    "customer": "Zeta Solutions",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-26T13:05:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "title": "Request for feature: Dark Mode toggle",
+    "description": "Customer requests a 'Dark Mode' option for the application interface to improve usability in low-light environments.",
+    "customer": "Eta Enterprises",
+    "priority": "Low",
+    "status": "New Feature Request",
+    "createdAt": "2025-09-26T15:20:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "title": "Mobile app crashes on iOS 17.5",
+    "description": "The native iOS application is crashing consistently when users attempt to upload a photo on devices running iOS version 17.5.",
+    "customer": "Theta Dynamics",
+    "priority": "Critical",
+    "status": "Investigating",
+    "createdAt": "2025-09-27T09:30:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "title": "Incorrect tax calculation for EU customers",
+    "description": "The system is miscalculating VAT for customers in certain European Union countries. Needs immediate fix for compliance.",
+    "customer": "Iota Systems",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-27T11:00:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "title": "Upgrade database schema for performance",
+    "description": "Routine maintenance task: Database schema needs review and potential upgrade to optimize query performance for large datasets.",
+    "customer": "Kappa Holdings",
+    "priority": "Medium",
+    "status": "Planned",
+    "createdAt": "2025-09-27T14:10:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "title": "Login page visual alignment issue on Chrome",
+    "description": "The input fields on the login page are slightly misaligned on the latest version of Chrome browser (Windows and Mac).",
+    "customer": "Lambda Solutions",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-28T07:45:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "title": "Integrate with new payment gateway (Stripe)",
+    "description": "Project request to integrate Stripe as an additional payment option for all online transactions.",
+    "customer": "Mu Systems",
+    "priority": "Medium",
+    "status": "Planned",
+    "createdAt": "2025-09-28T10:00:00Z"
+  }
+]
